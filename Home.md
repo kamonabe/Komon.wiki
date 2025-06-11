@@ -65,6 +65,12 @@ komon advise
 
 ---
 
+## 📚 Komonの主要スクリプト解説
+
+- [main.py の役割と使い方](主要スクリプト解説：main.py)
+
+---
+
 ### 🔍 これから追加予定のセクション（今後分離予定）
 
 - 使用履歴ファイルの構造（`history/usage_history.json` など）
